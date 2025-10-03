@@ -1,0 +1,9 @@
+streamlit
+openai
+google-generativeai
+groq
+python-dotenv
+Pillow
+requests
+SpeechRecognition
+pydub
